@@ -25,7 +25,7 @@ computer vision, and embedded control.
 
 ## 📄 Resume
 
-[View My Resume](./Resume.pdf)
+[View My Resume](resume.pdf)
 
 ## 🌐 Portfolio
 
